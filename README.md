@@ -1,6 +1,6 @@
 # How much does the validation split matter?
 **An audit of an E. coli ampicillin resistance classification study**  
-MD Fuad Al Hasan · Food Engineering & Technology · SUST
+
 
 A classifier could reach **74.8% accuracy** on these 841 records by assigning every observation to the majority class. That makes accuracy alone a weak way to judge this experiment. I used the saved predictions summarized in confusion matrices to examine class-specific errors and compared random splits with splits grouped by sequence type (MLST).
 
@@ -50,4 +50,3 @@ python plot.py
 - Only XGBoost had repeated split results. Model selection procedures differed, so the table cannot establish a definitive winner.
 - The audit reproduces aggregate statistics, not model training. It provides no external validation or evidence for clinical use.
 
-[Source notes and data dictionary](SOURCES.md) · [Confusion counts](counts.csv) · [Repeated scores](splits.csv)
