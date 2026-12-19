@@ -4,7 +4,6 @@
 
 A classifier could reach **74.8% accuracy** on these 841 records by assigning every observation to the majority class. That makes accuracy alone a weak way to judge this experiment. I used the saved predictions summarized in confusion matrices to examine class-specific errors and compared random splits with splits grouped by sequence type (MLST).
 
-![Sensitivity and specificity at a fixed threshold](comparison.png)
 
 ## What the numbers show
 
